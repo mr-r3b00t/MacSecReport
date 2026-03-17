@@ -76,7 +76,3 @@ The report is saved to `./reports/` and opened automatically.
 ## Disclaimer
 
 This tool is provided "as is" without warranty of any kind. It is intended for authorised security assessments only. Do not run on systems you do not own or have explicit permission to audit. The output should be validated by qualified security professionals before being used for compliance or remediation decisions.
-
-## License
-
-MIT
